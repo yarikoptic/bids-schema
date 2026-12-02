@@ -7,18 +7,18 @@
   "build_status": "success",
   "authors_count": 2,
   "stats": {
-    "_source_head_sha": "1b968dfc41355601f9c35f88f0b76ee6a1db488b",
-    "_collected_at": "2026-12-01T01:44:36Z",
+    "_source_head_sha": "753024c2369d33e37fdf859d8ed56af27ac51586",
+    "_collected_at": "2026-12-02T10:39:24Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2024-08-21T18:04:51Z",
-    "pr_updated_at": "2026-01-16T21:11:13Z",
+    "pr_updated_at": "2026-12-01T16:25:07Z",
     "review_decision": "REVIEW_REQUIRED",
     "commits": {
-      "count": 4,
+      "count": 5,
       "first_at": "2024-08-21T17:17:58Z",
-      "last_at": "2024-08-21T18:06:13Z"
+      "last_at": "2026-12-01T16:24:53Z"
     },
     "reviews": {
       "approved": 0,
