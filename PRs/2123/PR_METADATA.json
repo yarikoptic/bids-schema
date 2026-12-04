@@ -7,38 +7,38 @@
   "build_status": "success",
   "authors_count": 5,
   "stats": {
-    "_source_head_sha": "57a3a7960d91fb9cd462b8761862f1b824ee234b",
-    "_collected_at": "2026-12-03T14:57:37Z",
+    "_source_head_sha": "443d1de663e0fa4cc088b49a3f8d2e429ce05421",
+    "_collected_at": "2026-12-04T13:22:00Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2025-05-30T14:09:19Z",
-    "pr_updated_at": "2026-11-13T21:16:06Z",
+    "pr_updated_at": "2026-12-03T17:12:28Z",
     "review_decision": "CHANGES_REQUESTED",
     "commits": {
-      "count": 138,
+      "count": 142,
       "first_at": "2025-05-20T15:24:26Z",
-      "last_at": "2026-11-13T14:33:57Z"
+      "last_at": "2026-12-03T17:12:23Z"
     },
     "reviews": {
       "approved": 0,
       "changes_requested": 2,
-      "commented": 141,
+      "commented": 155,
       "dismissed": 1,
       "pending": 0,
-      "total": 144,
+      "total": 158,
       "by_author": {
         "effigies": {
           "approved": 0,
-          "commented": 19,
+          "commented": 25,
           "changes_requested": 0,
           "dismissed": 0,
           "pending": 0,
           "first_at": "2025-05-30T14:14:35Z",
-          "last_at": "2026-11-13T01:06:21Z",
+          "last_at": "2026-12-03T16:44:03Z",
           "last_state": "COMMENTED",
           "effective_state": null,
-          "total": 19
+          "total": 25
         },
         "surchs": {
           "approved": 0,
@@ -54,15 +54,15 @@
         },
         "ericearl": {
           "approved": 0,
-          "commented": 73,
+          "commented": 81,
           "changes_requested": 0,
           "dismissed": 0,
           "pending": 0,
           "first_at": "2025-05-30T15:01:22Z",
-          "last_at": "2026-11-05T14:21:54Z",
+          "last_at": "2026-12-03T16:29:22Z",
           "last_state": "COMMENTED",
           "effective_state": null,
-          "total": 73
+          "total": 81
         },
         "Arshitha": {
           "approved": 0,
@@ -200,8 +200,8 @@
     },
     "comments": {
       "issue_count": 81,
-      "review_thread_count": 188,
-      "total": 269,
+      "review_thread_count": 195,
+      "total": 276,
       "first_at": "2025-05-30T14:12:14Z",
       "last_at": "2026-11-13T21:13:20Z",
       "by_author": {
@@ -289,9 +289,9 @@
     },
     "review_threads": {
       "total": 122,
-      "unresolved": 47,
-      "unresolved_active": 15,
-      "unresolved_outdated": 32,
+      "unresolved": 36,
+      "unresolved_active": 5,
+      "unresolved_outdated": 31,
       "unresolved_by_author": {
         "surchs": {
           "count": 14,
@@ -314,7 +314,7 @@
           "last_at": "2025-10-16T21:55:51Z"
         },
         "yarikoptic": {
-          "count": 8,
+          "count": 6,
           "first_at": "2026-01-09T20:38:56Z",
           "last_at": "2026-11-13T21:13:20Z"
         },
@@ -324,9 +324,9 @@
           "last_at": "2026-06-25T18:17:24Z"
         },
         "effigies": {
-          "count": 13,
+          "count": 4,
           "first_at": "2026-08-06T21:02:03Z",
-          "last_at": "2026-11-13T01:06:21Z"
+          "last_at": "2026-11-13T00:13:19Z"
         }
       }
     }
