@@ -7,26 +7,26 @@
   "build_status": "success",
   "authors_count": 2,
   "stats": {
-    "_source_head_sha": "c1a5ff670e96e073dc78fc85526dc67ab6b0617c",
-    "_collected_at": "2026-12-08T01:47:41Z",
+    "_source_head_sha": "4461bf9b4b49ecc1b4d5d32f0866909800f59a33",
+    "_collected_at": "2026-12-08T23:27:40Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2026-01-15T19:25:10Z",
-    "pr_updated_at": "2026-12-07T23:16:47Z",
-    "review_decision": "APPROVED",
+    "pr_updated_at": "2026-12-08T10:18:18Z",
+    "review_decision": "CHANGES_REQUESTED",
     "commits": {
-      "count": 45,
+      "count": 46,
       "first_at": "2026-01-15T19:07:37Z",
-      "last_at": "2026-12-03T18:53:43Z"
+      "last_at": "2026-12-08T10:01:13Z"
     },
     "reviews": {
       "approved": 2,
-      "changes_requested": 0,
-      "commented": 41,
+      "changes_requested": 1,
+      "commented": 45,
       "dismissed": 0,
       "pending": 0,
-      "total": 43,
+      "total": 48,
       "by_author": {
         "effigies": {
           "approved": 1,
@@ -99,15 +99,27 @@
           "last_state": "COMMENTED",
           "effective_state": null,
           "total": 1
+        },
+        "ree-gupta": {
+          "approved": 0,
+          "commented": 4,
+          "changes_requested": 1,
+          "dismissed": 0,
+          "pending": 0,
+          "first_at": "2026-12-08T09:16:04Z",
+          "last_at": "2026-12-08T10:18:17Z",
+          "last_state": "CHANGES_REQUESTED",
+          "effective_state": "CHANGES_REQUESTED",
+          "total": 5
         }
       }
     },
     "comments": {
       "issue_count": 36,
-      "review_thread_count": 84,
-      "total": 120,
+      "review_thread_count": 90,
+      "total": 126,
       "first_at": "2026-01-15T19:27:10Z",
-      "last_at": "2026-12-07T23:10:41Z",
+      "last_at": "2026-12-08T10:15:18Z",
       "by_author": {
         "codecov": {
           "count": 1,
@@ -125,9 +137,9 @@
           "last_at": "2026-12-03T15:41:52Z"
         },
         "ree-gupta": {
-          "count": 8,
+          "count": 10,
           "first_at": "2026-02-03T13:20:54Z",
-          "last_at": "2026-12-03T18:55:05Z"
+          "last_at": "2026-12-08T10:15:18Z"
         },
         "robertoostenveld": {
           "count": 1,
@@ -167,10 +179,10 @@
       }
     },
     "review_threads": {
-      "total": 46,
-      "unresolved": 4,
+      "total": 48,
+      "unresolved": 6,
       "unresolved_active": 4,
-      "unresolved_outdated": 0,
+      "unresolved_outdated": 2,
       "unresolved_by_author": {
         "effigies": {
           "count": 1,
@@ -181,6 +193,11 @@
           "count": 3,
           "first_at": "2026-12-07T22:51:35Z",
           "last_at": "2026-12-07T23:10:41Z"
+        },
+        "ree-gupta": {
+          "count": 2,
+          "first_at": "2026-12-08T10:14:39Z",
+          "last_at": "2026-12-08T10:15:18Z"
         }
       }
     }
