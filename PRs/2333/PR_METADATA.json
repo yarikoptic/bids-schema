@@ -7,18 +7,18 @@
   "build_status": "success",
   "authors_count": 2,
   "stats": {
-    "_source_head_sha": "c1983c189927fd277ec5f9fdb894d86373a69271",
-    "_collected_at": "2026-12-19T16:54:05Z",
+    "_source_head_sha": "81673965811c6b608072cceee21a79043026c7e4",
+    "_collected_at": "2026-12-20T04:41:27Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2026-01-31T21:05:19Z",
-    "pr_updated_at": "2026-12-17T03:04:42Z",
+    "pr_updated_at": "2026-12-19T18:25:14Z",
     "review_decision": "REVIEW_REQUIRED",
     "commits": {
-      "count": 21,
+      "count": 22,
       "first_at": "2026-01-31T21:01:19Z",
-      "last_at": "2026-12-17T03:04:39Z"
+      "last_at": "2026-12-19T18:24:03Z"
     },
     "reviews": {
       "approved": 2,
@@ -91,11 +91,11 @@
       }
     },
     "comments": {
-      "issue_count": 32,
+      "issue_count": 33,
       "review_thread_count": 37,
-      "total": 69,
+      "total": 70,
       "first_at": "2026-01-31T21:10:00Z",
-      "last_at": "2026-12-17T02:23:00Z",
+      "last_at": "2026-12-19T18:25:14Z",
       "by_author": {
         "codecov": {
           "count": 1,
@@ -123,9 +123,9 @@
           "last_at": "2026-03-12T20:17:47Z"
         },
         "francopestilli": {
-          "count": 13,
+          "count": 14,
           "first_at": "2026-02-06T21:05:30Z",
-          "last_at": "2026-12-17T02:23:00Z"
+          "last_at": "2026-12-19T18:25:14Z"
         },
         "PeerHerholz": {
           "count": 2,
