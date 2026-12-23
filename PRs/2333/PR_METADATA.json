@@ -8,12 +8,12 @@
   "authors_count": 2,
   "stats": {
     "_source_head_sha": "604720e0352e873d35a1f368187496686beeb0d5",
-    "_collected_at": "2026-12-22T19:06:14Z",
+    "_collected_at": "2026-12-23T05:45:50Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2026-01-31T21:05:19Z",
-    "pr_updated_at": "2026-12-22T19:02:29Z",
+    "pr_updated_at": "2026-12-23T02:08:50Z",
     "review_decision": "REVIEW_REQUIRED",
     "commits": {
       "count": 21,
@@ -91,11 +91,11 @@
       }
     },
     "comments": {
-      "issue_count": 36,
+      "issue_count": 37,
       "review_thread_count": 37,
-      "total": 73,
+      "total": 74,
       "first_at": "2026-01-31T21:10:00Z",
-      "last_at": "2026-12-22T17:29:57Z",
+      "last_at": "2026-12-23T02:08:50Z",
       "by_author": {
         "codecov": {
           "count": 1,
@@ -123,9 +123,9 @@
           "last_at": "2026-03-12T20:17:47Z"
         },
         "francopestilli": {
-          "count": 15,
+          "count": 16,
           "first_at": "2026-02-06T21:05:30Z",
-          "last_at": "2026-12-22T11:42:40Z"
+          "last_at": "2026-12-23T02:08:50Z"
         },
         "PeerHerholz": {
           "count": 4,
