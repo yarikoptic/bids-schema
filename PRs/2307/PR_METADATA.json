@@ -7,26 +7,26 @@
   "build_status": "success",
   "authors_count": 2,
   "stats": {
-    "_source_head_sha": "4461bf9b4b49ecc1b4d5d32f0866909800f59a33",
-    "_collected_at": "2026-12-23T18:56:00Z",
+    "_source_head_sha": "98c99efda31e178cb757a1c9235d4d771688fb21",
+    "_collected_at": "2026-12-24T05:49:21Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2026-01-15T19:25:10Z",
-    "pr_updated_at": "2026-12-08T10:18:18Z",
-    "review_decision": "CHANGES_REQUESTED",
+    "pr_updated_at": "2026-12-24T05:34:02Z",
+    "review_decision": "APPROVED",
     "commits": {
-      "count": 46,
+      "count": 49,
       "first_at": "2026-01-15T19:07:37Z",
-      "last_at": "2026-12-08T10:01:13Z"
+      "last_at": "2026-12-24T00:24:19Z"
     },
     "reviews": {
-      "approved": 2,
+      "approved": 3,
       "changes_requested": 1,
-      "commented": 45,
+      "commented": 46,
       "dismissed": 0,
       "pending": 0,
-      "total": 48,
+      "total": 50,
       "by_author": {
         "effigies": {
           "approved": 1,
@@ -42,15 +42,15 @@
         },
         "bendichter": {
           "approved": 0,
-          "commented": 26,
+          "commented": 27,
           "changes_requested": 0,
           "dismissed": 0,
           "pending": 0,
           "first_at": "2026-07-07T23:25:15Z",
-          "last_at": "2026-09-28T19:52:51Z",
+          "last_at": "2026-12-24T00:21:32Z",
           "last_state": "COMMENTED",
           "effective_state": null,
-          "total": 26
+          "total": 27
         },
         "yarikoptic": {
           "approved": 1,
@@ -101,25 +101,25 @@
           "total": 1
         },
         "ree-gupta": {
-          "approved": 0,
+          "approved": 1,
           "commented": 4,
           "changes_requested": 1,
           "dismissed": 0,
           "pending": 0,
           "first_at": "2026-12-08T09:16:04Z",
-          "last_at": "2026-12-08T10:18:17Z",
-          "last_state": "CHANGES_REQUESTED",
-          "effective_state": "CHANGES_REQUESTED",
-          "total": 5
+          "last_at": "2026-12-24T05:34:02Z",
+          "last_state": "APPROVED",
+          "effective_state": "APPROVED",
+          "total": 6
         }
       }
     },
     "comments": {
-      "issue_count": 36,
-      "review_thread_count": 90,
-      "total": 126,
+      "issue_count": 37,
+      "review_thread_count": 91,
+      "total": 128,
       "first_at": "2026-01-15T19:27:10Z",
-      "last_at": "2026-12-08T10:15:18Z",
+      "last_at": "2026-12-24T00:25:00Z",
       "by_author": {
         "codecov": {
           "count": 1,
@@ -127,9 +127,9 @@
           "last_at": "2026-01-15T19:27:10Z"
         },
         "bendichter": {
-          "count": 7,
+          "count": 8,
           "first_at": "2026-01-21T15:15:04Z",
-          "last_at": "2026-09-23T14:06:08Z"
+          "last_at": "2026-12-24T00:25:00Z"
         },
         "effigies": {
           "count": 52,
@@ -180,26 +180,10 @@
     },
     "review_threads": {
       "total": 48,
-      "unresolved": 6,
-      "unresolved_active": 4,
-      "unresolved_outdated": 2,
-      "unresolved_by_author": {
-        "effigies": {
-          "count": 1,
-          "first_at": "2026-09-25T01:34:56Z",
-          "last_at": "2026-09-25T01:34:56Z"
-        },
-        "dorahermes": {
-          "count": 3,
-          "first_at": "2026-12-07T22:51:35Z",
-          "last_at": "2026-12-07T23:10:41Z"
-        },
-        "ree-gupta": {
-          "count": 2,
-          "first_at": "2026-12-08T10:14:39Z",
-          "last_at": "2026-12-08T10:15:18Z"
-        }
-      }
+      "unresolved": 0,
+      "unresolved_active": 0,
+      "unresolved_outdated": 0,
+      "unresolved_by_author": {}
     }
   },
   "_schema_version": 2
